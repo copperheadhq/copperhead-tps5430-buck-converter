@@ -121,10 +121,12 @@ LICENSES/   full text of the licences below
 
 | What | Licence |
 |---|---|
-| Hardware: everything under `hardware/`, `fab/` and `3d/` | **CERN-OHL-S-2.0** (strongly reciprocal) |
-| Documentation and images: `docs/`, `images/`, `README.md` | **CC-BY-4.0** |
+| Hardware: everything under `hardware/`, `fab/` and `3d/` | **Apache-2.0** |
+| Documentation and images: `docs/`, `images/`, `README.md` | **CC-BY-4.0** (the Markdown in `docs/` also Apache-2.0, at your option) |
 
 Full texts are in [`LICENSES/`](LICENSES/). See [`LICENSE`](LICENSE) for the per-directory
 statement.
 
-**No warranty.** CERN-OHL-S-2.0 sections 8 and 9 apply: no warranty, no liability.
+Until 2026-11-30 the hardware was CERN-OHL-S-2.0; see [`LICENSE`](LICENSE).
+
+**No warranty.** Apache-2.0 sections 7 and 8 apply: no warranty, no liability.
